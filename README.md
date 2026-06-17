@@ -11,3 +11,6 @@ https://colab.research.google.com/drive/1tbxhngqSgmxo9Pbw0hNu3jpmTbwqG1bH?usp=sh
 
 TP 4 Projeto de Bloco e Machine Learning:
 https://colab.research.google.com/drive/1jkib7AWC8JjIK1vQQao8rMp5FL2PseA8?usp=sharing
+
+TP 5 Projeto de Bloco e Machine Learning:
+https://colab.research.google.com/drive/1Ehq7F0JD8OifGls4fbD-qQQBfXe3Ehtf?usp=sharing
